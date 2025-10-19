@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d0a0a 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.App {
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  max-width: 500px;
+  width: 100%;
+  padding: 40px;
+  border: 3px solid #dc143c;
+}
+
+.App h1 {
+  text-align: center;
+  color: #dc143c;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.App > div:first-of-type {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d1a1a 100%);
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 2px solid #dc143c;
+  box-shadow: 0 5px 15px rgba(220, 20, 60, 0.2);
+}
+
+.App > div:first-of-type p {
+  color: #ffd700;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.App > div:first-of-type input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #ffd700;
+  font-size: 1rem;
+  background: #fff;
+  color: #1a1a1a;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.App > div:first-of-type input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.App > div:first-of-type input:focus {
+  border-color: #dc143c;
+  box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.1);
+  transform: translateY(-2px);
+}
+
+.App > p:first-of-type {
+  background: #dc143c;
+  color: #fff;
+  padding: 20px 25px;
+  border-radius: 30px 30px 30px 5px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  box-shadow: 0 8px 20px rgba(220, 20, 60, 0.4);
+  position: relative;
+  animation: slideIn 0.5s ease;
+  margin-right: 60px;
+}
+
+.App > p:first-of-type::before {
+  content: '💻';
+  position: absolute;
+  left: -20px;
+  top: -20px;
+  font-size: 1.8rem;
+  background: #ffd700;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.5);
+  border: 3px solid #fff;
+}
+
+.App > p:last-of-type {
+  background: #ffd700;
+  color: #1a1a1a;
+  padding: 20px 25px;
+  border-radius: 30px 30px 5px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-left: auto;
+  width: fit-content;
+  max-width: 75%;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+  position: relative;
+  animation: slideIn 0.5s ease;
+  margin-left: 60px;
+}
+
+.App > p:last-of-type::after {
+  content: '📱';
+  position: absolute;
+  right: -20px;
+  bottom: 50px;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  background: #dc143c;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(220, 20, 60, 0.5);
+  border: 3px solid #fff;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* usei os seletores diretos pq fiquei com preguiça de fazer css para cada um entao deixei tudo em um so
+https://www.youtube.com/watch?v=TRqiFPpw2fY&list=RDTRqiFPpw2fY&start_radio=1
+ */
